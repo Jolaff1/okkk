@@ -1,7 +1,7 @@
 @description Emptyee (test)
-@version 1.6
+@version 1.7
 @author tijo
 @provides
-  /Empty1.ReaperThemeZip
+  Empty1.ReaperThemeZip
   /Scripts/tijo - script 1.lua
   
