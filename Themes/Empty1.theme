@@ -1,7 +1,7 @@
 @description Emptyee (test)
-@version 1.8
+@version 1.9
 @author tijo
 @provides
   Empty1.ReaperThemeZip
-  Scripts/tijo - script 1.lua
+  [lua nomain] Scripts/tijo - script 1.lua
   
