@@ -3,5 +3,5 @@
 @author tijo
 @provides
   Empty1.ReaperThemeZip
-  [lua nomain] Scripts/tijo - script 1.lua
+  [lua main] Scripts/tijo - script 1.lua
   
