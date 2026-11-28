@@ -1,5 +1,5 @@
 -- @description Mon script de test
--- @version noindex
+-- @version version 1.0
 -- @author Jo tijo
 
 okkkk
