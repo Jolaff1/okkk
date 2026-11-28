@@ -1,0 +1,6 @@
+@description Emptyee (test)
+@version 1.4
+@author tijo
+@provides
+  Empty1.ReaperThemeZip
+  [script main] tijo - script 1.lua
